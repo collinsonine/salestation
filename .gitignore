@@ -3,7 +3,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
 /.phpunit.cache
 docker-compose.override.yml
@@ -12,7 +11,7 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 /.idea
-/.vscode
 /public
 !/public/barcode-images
 !/public/import_demo_files
+config.bat
